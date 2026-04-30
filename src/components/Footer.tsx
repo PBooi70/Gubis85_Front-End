@@ -116,7 +116,7 @@ export default function Footer() {
           </p>
           <a
             className="footer-bottom__signature"
-            href="http://www.princetech.co.za/"
+            href="http://princeton-tech.co.za/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Visit Princeton Technologies website"

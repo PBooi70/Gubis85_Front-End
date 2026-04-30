@@ -314,10 +314,10 @@ export default function Home() {
               first seven years of effective operations, the company secured
               major public-sector contracts supported by robust financial,
               digital, and operational systems. As part of our strategic
-              evolution, Gubis85 has adopted the “Built to Last 2028” strategy
-              positioning the organisation for long-term performance, leadership
-              continuity, and enhanced stakeholder confidence. Our focus remains
-              on safeguarding client assets, delivering service excellence, and
+              evolution, Gubis85 has adopted a strategy positioning the
+              organisation for long-term performance, leadership continuity,
+              and enhanced stakeholder confidence. Our focus remains on
+              safeguarding client assets, delivering service excellence, and
               empowering our workforce nationwide.
             </p>
           </div>
