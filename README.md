@@ -1,73 +1,34 @@
-# React + TypeScript + Vite
+# Gubis85 Front-End
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern security company website built with React, TypeScript, Vite, and Tailwind.
 
-Currently, two official plugins are available:
+## Live Demo
+https://PBooi70.github.io/Gubis85_Front-End/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Responsive design
+- Service showcase
+- Contact form integration
+- Clean UI/UX
 
-## React Compiler
+## Tech Stack
+React · TypeScript · Vite · Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Screenshots
 
-## Expanding the ESLint configuration
+### Hero Section
+![Hero](https://github.com/user-attachments/assets/d301a8dd-dec9-475e-ac55-ae7ef802ecc1)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Company Footprint
+![Footprint](https://github.com/user-attachments/assets/a49f5958-cd7c-418e-b229-63a15049b489)
 
-```js
-export default defineConfig([
-  globalIgnores(["dist"]),
-  {
-    files: ["**/*.{ts,tsx}"],
-    extends: [
-      // Other configs...
+### Services Offered
+![Services](https://github.com/user-attachments/assets/b3ba4f6f-9b58-47f2-a377-92b898440696)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Installation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from "eslint-plugin-react-x";
-import reactDom from "eslint-plugin-react-dom";
-
-export default defineConfig([
-  globalIgnores(["dist"]),
-  {
-    files: ["**/*.{ts,tsx}"],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs["recommended-typescript"],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+```bash
+git clone https://github.com/PBooi70/Gubis85_Front-End.git
+cd Gubis85_Front-End
+npm install
+npm run dev
